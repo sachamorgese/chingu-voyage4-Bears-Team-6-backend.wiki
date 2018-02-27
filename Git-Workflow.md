@@ -14,6 +14,7 @@ To make sure everything works as expected, please follow this rules:
 * Set someone as a reviewer.
 * If the reviewer asks you to change something, change it and push it again to the same branch.
 * If everything is fine, it will be merged and WaffleBot will close the issue.
+* At first I will be the one who merges after reviewing the code myself as well.
 
 ## Commit naming convention
 We will use SCM (Semantic Commit Messages):
