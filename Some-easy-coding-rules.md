@@ -23,7 +23,7 @@ delete obj.hello --- RIGHT
 ############
   Function Hello //Function name
   Logs 'Hello' in the console // Function description. Answer to the question "What does it do?"
-  Arguments: None // The arguments you pass to the function
+  Params: None // The arguments you pass to the function
   Returns: Nothing // What your function returns
 ############
 const hello = () => {
