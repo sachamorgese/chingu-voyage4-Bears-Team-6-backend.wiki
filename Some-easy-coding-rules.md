@@ -19,7 +19,7 @@ delete obj.hello --- RIGHT
 
 * Use arrow functions everywhere (functions, callback functions, ecc) unless you need "this" not to be binded to the scope.
 * Functions should have a comment with the following structure:
-`
+```
 ############
   Function Hello //Function name
   Logs 'Hello' in the console // Function description. Answer to the question "What does it do?"
@@ -29,6 +29,6 @@ delete obj.hello --- RIGHT
 const hello = () => {
   console.log('Hello!')
 }
-`
+```
 ## Comments
 * There's no such things as too many comments. Make sure everyone understands easily what your code does.
