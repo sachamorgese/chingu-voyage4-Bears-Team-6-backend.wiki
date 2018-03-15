@@ -14,9 +14,9 @@ Some explanations for back-end flow.
 
 - Flow:
 
-+ register
++ register - Register user with username, email and password using Passport-local strategy. Send token to response after successful register. End-point: post - api/auth/register
 
-+ login
++ login - Login user with email and password. Send token to response after successful login. Oauth login with facebook, google+ or twitter will be added in future. End-point: post - api/auth/local-login
 
 + other routes
 
